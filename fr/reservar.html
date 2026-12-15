@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Réserver L'Ametller · Maison de village dans l'Empordà · Tarifs 2026</title>
+<meta name="description" content="Réservez la maison de village L'Ametller à Ordis. Disponibilité en ligne, tarifs à partir de 420 €/nuit. Haute saison juillet, août et Noël. Confirmation sous 24 h.">
+<link rel="alternate" hreflang="ca" href="https://ametlleremporda.com/reservar.html" />
+<link rel="alternate" hreflang="es" href="https://ametlleremporda.com/es/reservar.html" />
+<link rel="alternate" hreflang="en" href="https://ametlleremporda.com/en/reservar.html" />
+<link rel="alternate" hreflang="fr" href="https://ametlleremporda.com/fr/reservar.html" />
+<link rel="alternate" hreflang="x-default" href="https://ametlleremporda.com/reservar.html" />
+<link rel="canonical" href="https://ametlleremporda.com/fr/reservar.html" />
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:title" content="Réserver L'Ametller · Maison de village dans l'Empordà · Tarifs 2026">
+<meta property="og:description" content="Réservez la maison de village L'Ametller à Ordis. Disponibilité en ligne, tarifs à partir de 420 €/nuit. Haute saison juillet, août et Noël. Confirmation sous 24 h.">
+<meta property="og:url" content="https://ametlleremporda.com/fr/reservar.html">
+<meta property="og:image" content="https://ametlleremporda.com/uploads/main.jpg">
+<meta property="og:site_name" content="L'Ametller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Réserver L'Ametller · Maison de village dans l'Empordà · Tarifs 2026">
+<meta name="twitter:description" content="Réservez la maison de village L'Ametller à Ordis. Disponibilité en ligne, tarifs à partir de 420 €/nuit. Haute saison juillet, août et Noël. Confirmation sous 24 h.">
+<meta name="twitter:image" content="https://ametlleremporda.com/uploads/main.jpg">
+<link rel="stylesheet" href="/styles.css">
+<style>
+  .res-page { min-height: 100vh; background: var(--paper); }
+
+  .res-head {
+    background: var(--moss);
+    color: var(--paper);
+    padding: 80px var(--gutter) 60px;
+  }
+  .res-head__inner {
+    max-width: 1340px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    align-items: end;
+  }
+  .res-head h1 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(2.25rem, 5.25vw, 4.51rem);
+    line-height: 0.92;
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+  .res-head h1 em { font-style: italic; color: var(--sage-soft); }
+  .res-head .lede {
+    font-size: 19px;
+    line-height: 1.6;
+    max-width: 42ch;
+    margin: 0;
+    color: rgba(246,241,229,0.85);
+  }
+  .res-head .breadcrumb {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--sage-soft);
+    margin-bottom: 28px;
+  }
+
+  /* main grid */
+  .res-main {
+    max-width: 1340px;
+    margin: 0 auto;
+    padding: 64px var(--gutter);
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+
+  /* calendar */
+  .res-cal {
+    background: var(--paper-light);
+    padding: 32px;
+    border: 1px solid var(--line);
+  }
+  .res-cal__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+  .res-cal__head h2 {
+    font-family: var(--display);
+    font-size: 1.8rem;
+    margin: 0;
+    color: var(--moss);
+  }
+  .res-cal__nav { display: flex; gap: 4px; }
+  .res-cal__nav button {
+    background: none;
+    border: 1px solid var(--line);
+    padding: 8px 14px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    color: var(--moss);
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .res-cal__nav button:hover { background: var(--sage-bg); }
+
+  .res-cal__legend {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+    padding-bottom: 16px;
+    border-bottom: 1px dashed var(--line-soft);
+  }
+  .res-cal__legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  .legend-dot { width: 10px; height: 10px; border-radius: 50%; }
+  .legend-dot.free { background: var(--paper); border: 1px solid var(--sage); }
+  .legend-dot.busy { background: var(--accent); }
+  .legend-dot.sel { background: var(--moss); }
+
+  .sync-status {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    min-height: 14px;
+    color: var(--ink-muted);
+  }
+  .sync-status.error {
+    color: var(--accent);
+    text-transform: none;
+    letter-spacing: 0.04em;
+    font-size: 12px;
+    line-height: 1.5;
+    padding: 10px 12px;
+    background: rgba(0,0,0,0.03);
+    border-left: 2px solid var(--accent);
+  }
+
+  .res-cal__months {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+  .res-month h4 {
+    font-family: var(--display);
+    font-size: 1.3rem;
+    margin: 0 0 14px;
+    color: var(--moss);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .res-month h4 small {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    font-weight: 400;
+  }
+  .res-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 3px;
+  }
+  .res-grid .dow {
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    text-align: center;
+    padding-bottom: 4px;
+  }
+  .res-day {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--body);
+    font-size: 14px;
+    color: var(--ink);
+    background: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.12s ease;
+  }
+  .res-day:hover:not(.busy):not(.past):not(.empty) { background: var(--sage-bg); }
+  .res-day.empty { cursor: default; }
+  .res-day.past {
+    color: var(--ink-muted);
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+  .res-day.past:hover { background: transparent; }
+  .res-day.busy {
+    background: var(--accent);
+    color: var(--paper);
+    cursor: not-allowed;
+    text-decoration: line-through;
+    text-decoration-thickness: 1px;
+  }
+  .res-day.busy:hover { background: var(--accent); }
+  .res-day.selected, .res-day.start, .res-day.end {
+    background: var(--moss);
+    color: var(--paper);
+  }
+  .res-day.in-range {
+    background: var(--sage-soft);
+    border-radius: 0;
+    color: var(--moss);
+  }
+  .res-day.start { border-radius: 50% 0 0 50%; }
+  .res-day.end { border-radius: 0 50% 50% 0; }
+
+  /* RIGHT — summary */
+  .res-summary {
+    background: var(--moss);
+    color: var(--paper);
+    padding: 32px;
+    position: sticky;
+    top: 100px;
+  }
+  .res-summary h3 {
+    font-family: var(--display);
+    font-size: 1.7rem;
+    margin: 0 0 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(246,241,229,0.18);
+  }
+
+  .summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(246,241,229,0.12);
+    font-family: var(--body);
+    font-size: 16px;
+  }
+  .summary-row .lbl {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--sage-soft);
+  }
+  .summary-row .val {
+    color: var(--paper);
+  }
+  .summary-row .val.muted { opacity: 0.55; }
+
+  .total {
+    margin-top: 18px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(246,241,229,0.28);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .total .lbl {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--sage-soft);
+  }
+  .total .val {
+    font-family: var(--display);
+    font-size: 2.4rem;
+    color: var(--paper);
+  }
+  .total .val small {
+    font-family: var(--body);
+    font-size: 0.5em;
+    color: var(--sage-soft);
+    margin-left: 6px;
+  }
+
+  .res-fields {
+    margin-top: 24px;
+  }
+  .res-fields .field { margin-bottom: 16px; }
+  .res-fields .field label {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--sage-soft);
+    display: block;
+    margin-bottom: 6px;
+  }
+  .res-fields .field input, .res-fields .field select {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid rgba(246,241,229,0.3);
+    color: var(--paper);
+    font-family: var(--body);
+    font-size: 17px;
+    padding: 8px 0;
+    outline: none;
+  }
+  .res-fields .field input::placeholder { color: rgba(246,241,229,0.45); }
+  .res-fields .field input:focus, .res-fields .field select:focus { border-bottom-color: var(--paper); }
+  .res-fields .field select option { background: var(--moss); }
+
+  .res-submit {
+    width: 100%;
+    background: var(--paper);
+    color: var(--moss);
+    border: 0;
+    padding: 18px;
+    font-family: var(--body);
+    font-size: 17px;
+    margin-top: 24px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    letter-spacing: 0.01em;
+  }
+  .res-submit:hover { background: var(--paper-deep); }
+  .res-submit:disabled { opacity: 0.4; cursor: not-allowed; }
+
+  .res-foot-note {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--sage-soft);
+    margin-top: 16px;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  /* field error state */
+  .field .field-err {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    margin-top: 6px;
+    display: none;
+  }
+  .field.invalid .field-err { display: block; }
+  .field.invalid input { border-bottom-color: var(--accent); }
+
+  /* pricing strip */
+  .pricing-strip {
+    background: var(--moss);
+    color: var(--paper);
+    padding: clamp(2.25rem, 4.51vw, 3.75rem) var(--gutter);
+  }
+  .pricing-strip__inner {
+    max-width: 1340px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 60px;
+    align-items: start;
+  }
+  .pricing-strip h2 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(1.65rem, 3.0vw, 2.25rem);
+    line-height: 1;
+    letter-spacing: -0.015em;
+    margin: 0;
+  }
+  .pricing-strip h2 em { font-style: italic; color: var(--sage-soft); }
+  .pricing-strip .eyebrow-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--sage-soft);
+    margin-bottom: 16px;
+  }
+  .pricing-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  .pricing-card {
+    background: rgba(246,241,229,0.07);
+    border-top: 3px solid rgba(246,241,229,0.18);
+    padding: 28px 24px;
+  }
+  .pricing-card--alta {
+    background: rgba(246,241,229,0.13);
+    border-top-color: var(--sage-soft);
+  }
+  .pricing-card__label {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--sage-soft);
+    margin-bottom: 14px;
+  }
+  .pricing-card__price {
+    font-family: var(--display);
+    font-size: 2.6rem;
+    line-height: 1;
+    margin-bottom: 10px;
+  }
+  .pricing-card__price span { font-size: 1rem; opacity: 0.6; margin-left: 4px; }
+
+  /* Taula de tarifes per període — sobre fons fosc (.pricing-strip) */
+  .rate-table {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 48px;
+    margin-bottom: 24px;
+  }
+  .rate-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(246,241,229,0.15);
+  }
+  .rate-row span {
+    font-family: var(--body);
+    font-size: 16px;
+    color: var(--paper);
+  }
+  .rate-row span small {
+    font-family: var(--body);
+    font-size: 13px;
+    letter-spacing: 0;
+    text-transform: none;
+    font-style: italic;
+    color: var(--sage-soft);
+    display: block;
+    margin-top: 4px;
+  }
+  .rate-row b {
+    font-family: var(--display);
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--paper);
+    white-space: nowrap;
+  }
+  .rate-special {
+    background: rgba(246,241,229,0.09);
+    border-top: 3px solid var(--sage-soft);
+    padding: 22px 26px 8px;
+  }
+  .rate-special__h {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--sage-soft);
+    margin-bottom: 8px;
+  }
+  .rate-special .rate-row b { color: var(--sage-soft); }
+  .rate-special .rate-row:last-child { border-bottom: 0; }
+  .pricing-card__desc {
+    font-size: 14px;
+    opacity: 0.65;
+    line-height: 1.45;
+    margin-bottom: 14px;
+  }
+  .pricing-card__min {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--sage-soft);
+  }
+  .pricing-note {
+    font-size: 13px;
+    opacity: 0.55;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* policies */
+  .policies {
+    background: var(--paper-deep);
+    padding: clamp(3.0rem, 6.0vw, 5.25rem) var(--gutter);
+  }
+  .policies__inner {
+    max-width: 1340px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 80px;
+  }
+  .policies h2 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(1.65rem, 3.0vw, 2.25rem);
+    line-height: 1;
+    margin: 0;
+    color: var(--moss);
+    letter-spacing: -0.015em;
+  }
+  .policies h2 em { font-style: italic; color: var(--sage); }
+  .policies__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 56px;
+  }
+  .policy {
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+  }
+  .policy h3 {
+    font-family: var(--display);
+    font-size: 1.4rem;
+    color: var(--moss);
+    margin: 0 0 8px;
+  }
+  .policy p { color: var(--ink-soft); font-size: 15px; line-height: 1.55; margin: 0; }
+
+  @media (max-width: 900px) {
+    .res-head__inner { grid-template-columns: 1fr; gap: 32px; }
+    .res-main { grid-template-columns: 1fr; gap: 32px; padding: 32px var(--gutter); }
+    .res-cal__months { grid-template-columns: 1fr; }
+    .res-summary { position: static; }
+    .policies__inner, .policies__list { grid-template-columns: 1fr; gap: 32px; }
+    .pricing-strip__inner { grid-template-columns: 1fr; gap: 32px; }
+    .pricing-cards, .rate-table { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>
+<!-- Meta Pixel Code -->
+<script src="https://connect.facebook.net/signals/config/4807447026179757?v=2.9.438&amp;r=stable&amp;domain=127.0.0.1&amp;hme=4453c87d489b6902031c012cadd2731893cd69feb64fe8a61b339727247a7703&amp;ex_m=118%2C242%2C171%2C27%2C82%2C83%2C162%2C78%2C77%2C11%2C181%2C102%2C20%2C153%2C141%2C46%2C85%2C90%2C149%2C176%2C183%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C115%2C161%2C72%2C185%2C110%2C184%2C211%2C263%2C37%2C84%2C283%2C282%2C281%2C14%2C25%2C28%2C40%2C62%2C117%2C68%2C10%2C73%2C111%2C112%2C113%2C119%2C144%2C38%2C36%2C146%2C147%2C148%2C143%2C142%2C172%2C86%2C175%2C173%2C174%2C57%2C69%2C67%2C137%2C19%2C179%2C52%2C333%2C334%2C335%2C332%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C163%2C87%2C126%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C124%2C160%2C164%2C53%2C125%2C29%2C26%2C133%2C79%2C43%2C166%2C165%2C167%2C157%2C155%2C30%2C42%2C66%2C123%2C178%2C80%2C21%2C128%2C93%2C76%2C23%2C97%2C98%2C130%2C96%2C151%2C150%2C154%2C109%2C177%2C180%2C41%2C349%2C371%2C256%2C238%2C70%2C239%2C237%2C374%2C365%2C59%2C257%2C121%2C145%2C92%2C135%2C61%2C54%2C56%2C127%2C134%2C140%2C139%2C65%2C74%2C168%2C88%2C89%2C129%2C44%2C39%2C60%2C63%2C114%2C182%2C1%2C138%2C16%2C136%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C132%2C101%2C100%2C187%2C188%2C106%2C107%2C9%2C116%2C186%2C58%2C158%2C99%2C91%2C81%2C131%2C120%2C169%2C50%2C159%2C0%2C94%2C152%2C156%2C170%2C45%2C122%2C13%2C189" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '4807447026179757');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=4807447026179757&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<!-- OpenAI Ads Pixel -->
+<script>
+  window.oaiq = window.oaiq || function () {
+    (window.oaiq.q = window.oaiq.q || []).push(arguments);
+  };
+  oaiq("init", { pixelId: "3bCNoikgMTNQDa7kMcjE8u" });
+</script>
+<script async="" src="https://bzrcdn.openai.com/sdk/oaiq.min.js"></script>
+<!-- End OpenAI Ads Pixel -->
+</head>
+<body class="res-page" data-screen-label="06 Reservar">
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="/fr/" class="brand"><img src="/uploads/logo-branca.png" class="brand__logo" alt="" aria-hidden="true">L'Ametller</a>
+    <nav class="nav">
+      <a href="/fr/" data-i18n="nav_home">Accueil</a>
+      <a href="/fr/la-casa.html" data-i18n="nav_casa">La maison</a>
+      <a href="/fr/lentorn.html" data-i18n="nav_entorn">Les environs</a>
+      <a href="/fr/ubicacio.html" data-i18n="nav_ubicacio">Situation</a>
+      <a href="/fr/contacte.html" data-i18n="nav_contacte">Contact</a>
+    </nav>
+    <div style="display:flex; gap:18px; align-items:center;">
+      <div class="lang-switch">
+            <a href="/reservar.html" hreflang="ca">CA</a>
+            <a href="/es/reservar.html" hreflang="es">ES</a>
+            <a href="/en/reservar.html" hreflang="en">EN</a>
+            <a href="/fr/reservar.html" class="is-active" hreflang="fr">FR</a>
+            </div>
+    </div>
+  </div>
+</header>
+
+<section class="res-head">
+  <div class="res-head__inner">
+    <div>
+      <div class="breadcrumb">L'Ametller / Réserver</div>
+      <h1 data-i18n="res_h1">Réserver<br><em>L'Ametller</em>.</h1>
+    </div>
+    <p class="lede" data-i18n="res_lede">Choisissez vos dates, remplissez le formulaire et nous confirmons dans les 24 heures. La réservation n'est confirmée que lorsque vous recevez notre e-mail — nous ne prélevons rien avant.</p>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-strip">
+  <div class="pricing-strip__inner">
+    <div>
+      <h2 data-i18n="res_tarifes_h2">Nos <em>tarifs</em>.</h2>
+    </div>
+    <div>
+      <div class="rate-table">
+        <div class="rate-row"><span data-i18n="rate_gen_abr">Janvier — Avril</span><b>420 €</b></div>
+        <div class="rate-row"><span data-i18n="rate_maig">Mai</span><b>430 €</b></div>
+        <div class="rate-row"><span data-i18n="rate_juny">Juin</span><b>440 €</b></div>
+        <div class="rate-row"><span data-i18n="rate_juliol">Juillet</span><b>480 €</b></div>
+        <div class="rate-row"><span data-i18n="rate_agost">Août</span><b>530 €</b></div>
+        <div class="rate-row"><span data-i18n="rate_setembre">Septembre</span><b>430 €</b></div>
+        <div class="rate-row"><span data-i18n="rate_oct_des">Octobre — Décembre</span><b>420 €</b></div>
+      </div>
+
+      <div class="rate-special">
+        <div class="rate-row"><span data-i18n="rate_santjoan">Sant Joan <small>23–24 juin</small></span><b>480 €</b></div>
+        <div class="rate-row"><span data-i18n="rate_purissima">Pont de la Puríssima <small>5–8 décembre</small></span><b>440 €</b></div>
+        <div class="rate-row"><span data-i18n="rate_nadal">Noël <small>24 décembre – 1 janvier</small></span><b>460 €</b></div>
+      </div>
+      <p class="pricing-note" data-i18n="res_tarifes_note">Prix final sans surprises — ménage final et linge inclus.</p>
+    </div>
+  </div>
+</section>
+
+<main class="res-main">
+  <!-- CALENDAR -->
+  <div class="res-cal">
+    <div class="res-cal__head">
+      <h2>Disponibilité</h2>
+      <div class="res-cal__nav">
+        <button id="prev-month" disabled="" style="opacity: 0.3; cursor: not-allowed;">← Précédent</button>
+        <button id="next-month">Suivant →</button>
+      </div>
+    </div>
+
+    <div class="res-cal__legend">
+      <span><span class="legend-dot free"></span>Disponible</span>
+      <span><span class="legend-dot busy"></span>Réservé</span>
+      <span><span class="legend-dot sel"></span>Votre sélection</span>
+    </div>
+
+    <div class="sync-status" id="sync-status">— Sincronitzat amb Booking i Airbnb · 08:40</div>
+
+    <div class="res-cal__months" id="months"><div class="res-month"><h4><span>Novembre</span><small>2026</small></h4><div class="res-grid"><div class="dow">lu</div><div class="dow">ma</div><div class="dow">me</div><div class="dow">je</div><div class="dow">ve</div><div class="dow">sa</div><div class="dow">di</div><div class="res-day empty"></div><div class="res-day empty"></div><div class="res-day empty"></div><div class="res-day empty"></div><div class="res-day empty"></div><div class="res-day empty"></div><div class="res-day past" data-key="2026-11-1" data-year="2026" data-month="10" data-day="1">1</div><div class="res-day past" data-key="2026-11-2" data-year="2026" data-month="10" data-day="2">2</div><div class="res-day past" data-key="2026-11-3" data-year="2026" data-month="10" data-day="3">3</div><div class="res-day past" data-key="2026-11-4" data-year="2026" data-month="10" data-day="4">4</div><div class="res-day past" data-key="2026-11-5" data-year="2026" data-month="10" data-day="5">5</div><div class="res-day past" data-key="2026-11-6" data-year="2026" data-month="10" data-day="6">6</div><div class="res-day busy" data-key="2026-11-7" data-year="2026" data-month="10" data-day="7">7</div><div class="res-day busy" data-key="2026-11-8" data-year="2026" data-month="10" data-day="8">8</div><div class="res-day busy" data-key="2026-11-9" data-year="2026" data-month="10" data-day="9">9</div><div class="res-day busy" data-key="2026-11-10" data-year="2026" data-month="10" data-day="10">10</div><div class="res-day busy" data-key="2026-11-11" data-year="2026" data-month="10" data-day="11">11</div><div class="res-day busy" data-key="2026-11-12" data-year="2026" data-month="10" data-day="12">12</div><div class="res-day busy" data-key="2026-11-13" data-year="2026" data-month="10" data-day="13">13</div><div class="res-day busy" data-key="2026-11-14" data-year="2026" data-month="10" data-day="14">14</div><div class="res-day" data-key="2026-11-15" data-year="2026" data-month="10" data-day="15">15</div><div class="res-day" data-key="2026-11-16" data-year="2026" data-month="10" data-day="16">16</div><div class="res-day" data-key="2026-11-17" data-year="2026" data-month="10" data-day="17">17</div><div class="res-day" data-key="2026-11-18" data-year="2026" data-month="10" data-day="18">18</div><div class="res-day" data-key="2026-11-19" data-year="2026" data-month="10" data-day="19">19</div><div class="res-day" data-key="2026-11-20" data-year="2026" data-month="10" data-day="20">20</div><div class="res-day" data-key="2026-11-21" data-year="2026" data-month="10" data-day="21">21</div><div class="res-day" data-key="2026-11-22" data-year="2026" data-month="10" data-day="22">22</div><div class="res-day" data-key="2026-11-23" data-year="2026" data-month="10" data-day="23">23</div><div class="res-day" data-key="2026-11-24" data-year="2026" data-month="10" data-day="24">24</div><div class="res-day" data-key="2026-11-25" data-year="2026" data-month="10" data-day="25">25</div><div class="res-day" data-key="2026-11-26" data-year="2026" data-month="10" data-day="26">26</div><div class="res-day" data-key="2026-11-27" data-year="2026" data-month="10" data-day="27">27</div><div class="res-day" data-key="2026-11-28" data-year="2026" data-month="10" data-day="28">28</div><div class="res-day" data-key="2026-11-29" data-year="2026" data-month="10" data-day="29">29</div><div class="res-day" data-key="2026-11-30" data-year="2026" data-month="10" data-day="30">30</div></div></div><div class="res-month"><h4><span>Décembre</span><small>2026</small></h4><div class="res-grid"><div class="dow">lu</div><div class="dow">ma</div><div class="dow">me</div><div class="dow">je</div><div class="dow">ve</div><div class="dow">sa</div><div class="dow">di</div><div class="res-day empty"></div><div class="res-day" data-key="2026-12-1" data-year="2026" data-month="11" data-day="1">1</div><div class="res-day" data-key="2026-12-2" data-year="2026" data-month="11" data-day="2">2</div><div class="res-day" data-key="2026-12-3" data-year="2026" data-month="11" data-day="3">3</div><div class="res-day" data-key="2026-12-4" data-year="2026" data-month="11" data-day="4">4</div><div class="res-day" data-key="2026-12-5" data-year="2026" data-month="11" data-day="5">5</div><div class="res-day" data-key="2026-12-6" data-year="2026" data-month="11" data-day="6">6</div><div class="res-day" data-key="2026-12-7" data-year="2026" data-month="11" data-day="7">7</div><div class="res-day" data-key="2026-12-8" data-year="2026" data-month="11" data-day="8">8</div><div class="res-day" data-key="2026-12-9" data-year="2026" data-month="11" data-day="9">9</div><div class="res-day" data-key="2026-12-10" data-year="2026" data-month="11" data-day="10">10</div><div class="res-day" data-key="2026-12-11" data-year="2026" data-month="11" data-day="11">11</div><div class="res-day busy" data-key="2026-12-12" data-year="2026" data-month="11" data-day="12">12</div><div class="res-day" data-key="2026-12-13" data-year="2026" data-month="11" data-day="13">13</div><div class="res-day" data-key="2026-12-14" data-year="2026" data-month="11" data-day="14">14</div><div class="res-day" data-key="2026-12-15" data-year="2026" data-month="11" data-day="15">15</div><div class="res-day" data-key="2026-12-16" data-year="2026" data-month="11" data-day="16">16</div><div class="res-day" data-key="2026-12-17" data-year="2026" data-month="11" data-day="17">17</div><div class="res-day" data-key="2026-12-18" data-year="2026" data-month="11" data-day="18">18</div><div class="res-day" data-key="2026-12-19" data-year="2026" data-month="11" data-day="19">19</div><div class="res-day busy" data-key="2026-12-20" data-year="2026" data-month="11" data-day="20">20</div><div class="res-day busy" data-key="2026-12-21" data-year="2026" data-month="11" data-day="21">21</div><div class="res-day busy" data-key="2026-12-22" data-year="2026" data-month="11" data-day="22">22</div><div class="res-day busy" data-key="2026-12-23" data-year="2026" data-month="11" data-day="23">23</div><div class="res-day busy" data-key="2026-12-24" data-year="2026" data-month="11" data-day="24">24</div><div class="res-day busy" data-key="2026-12-25" data-year="2026" data-month="11" data-day="25">25</div><div class="res-day busy" data-key="2026-12-26" data-year="2026" data-month="11" data-day="26">26</div><div class="res-day busy" data-key="2026-12-27" data-year="2026" data-month="11" data-day="27">27</div><div class="res-day" data-key="2026-12-28" data-year="2026" data-month="11" data-day="28">28</div><div class="res-day" data-key="2026-12-29" data-year="2026" data-month="11" data-day="29">29</div><div class="res-day" data-key="2026-12-30" data-year="2026" data-month="11" data-day="30">30</div><div class="res-day busy" data-key="2026-12-31" data-year="2026" data-month="11" data-day="31">31</div></div></div></div>
+
+    <p style="font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ink-muted); margin-top: 24px;">— Séjour minimum · 2 nuits en général · 3–7 nuits (été et fériés, nous consulter)</p>
+  </div>
+
+  <!-- SUMMARY -->
+  <aside class="res-summary">
+    <h3>Votre séjour</h3>
+
+    <div class="summary-row">
+      <span class="lbl">— Arrivée</span>
+      <span class="val muted" id="sum-start">— · — · —</span>
+    </div>
+    <div class="summary-row">
+      <span class="lbl">— Départ</span>
+      <span class="val muted" id="sum-end">— · — · —</span>
+    </div>
+    <div class="summary-row">
+      <span class="lbl">— Nuits</span>
+      <span class="val muted" id="sum-nights">—</span>
+    </div>
+
+    <div class="res-fields">
+      <div class="field">
+        <label>Personnes</label>
+        <input id="ppl" name="persones" type="text" placeholder="p.ex. 8 persones" data-ca-placeholder="p.ex. 8 persones">
+      </div>
+      <div class="field">
+        <label>Nom et prénom</label>
+        <input id="res-nom" name="nom" type="text" placeholder="Votre nom" required="" data-ca-placeholder="El vostre nom">
+      </div>
+      <div class="field" id="email-field">
+        <label>E-mail <span style="color:var(--accent);font-size:0.85em;">*</span></label>
+        <input id="res-email" name="correu" type="email" placeholder="votre@email.com" required="" data-ca-placeholder="el-vostre@correu.com">
+        <span class="field-err" id="email-err">Cal introduir un correu vàlid</span>
+      </div>
+      <div class="field">
+        <label>Téléphone</label>
+        <input id="res-tel" name="telefon" type="tel" placeholder="+34 ___ __ __ __" data-ca-placeholder="+34 ___ __ __ __">
+      </div>
+    </div>
+
+    <div class="total">
+      <span class="lbl">— Estimation</span>
+      <span class="val" id="total">— €</span>
+    </div>
+
+    <button class="res-submit" id="submit-btn" disabled="">Demander la réservation</button>
+
+    <p class="res-foot-note">— Aucun paiement avant confirmation<br>— Annulation gratuite jusqu'à 30 jours</p>
+  </aside>
+</main>
+
+<!-- EXTERNAL BOOKING -->
+<section class="ext-booking" style="background: var(--paper-deep); padding: clamp(2.25rem, 4.51vw, 3.75rem) var(--gutter);">
+  <div style="max-width: 1340px; margin: 0 auto;">
+    <div style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 16px;">— Vous pouvez aussi réserver directement ici</div>
+    <script src="https://www.casasrurales.net/ebooking/js/resize.js"></script>
+    <div class="cr-iframecont" style="min-height: 400px;">
+      <iframe id="cr-iframev1" class="cr-iframev1" src="https://www.casasrurales.net/ebooking/mod_2.php?id=77865&amp;k=ab57c75de140976b414deb78e086ac33" frameborder="0" scrolling="no" width="100%" height="100%" style="min-height: 474px; height: 474px;"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- POLICIES -->
+<section class="policies">
+  <div class="policies__inner">
+    <h2 data-i18n="res_conditions_h2">Les <em>conditions</em>.</h2>
+    <div class="policies__list">
+      <div class="policy">
+        <h3>Séjours minimums</h3>
+        <p>En général 2 nuits. Mois d'été et jours fériés, entre 3 et 7 nuits (nous consulter).</p>
+      </div>
+      <div class="policy">
+        <h3>Arrivée et départ</h3>
+        <p>Arrivée à partir de 16 h. Départ avant 11 h. Si vous avez besoin de flexibilité, demandez-nous.</p>
+      </div>
+      <div class="policy">
+        <h3>Annulation</h3>
+        <p>Gratuite jusqu'à 30 jours avant. Ensuite 50 % du total. Une semaine avant, 100 %.</p>
+      </div>
+      <div class="policy">
+        <h3>Chiens</h3>
+        <p>Non admis à l'intérieur. Bienvenus dans le jardin. Nous consulter.</p>
+      </div>
+      <div class="policy">
+        <h3>Ménage</h3>
+        <p>Nettoyage final inclus dans le prix. Draps et serviettes aussi. Nous demandons juste de laisser la cuisine sans vaisselle sale.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4 class="footer-mark">L'Ametller<em>.</em></h4>
+      <p style="opacity:0.75; font-size:15px; line-height:1.6; max-width:32ch;">Casa de poble familiar al cor de l'Alt Empordà. Plaça Catalunya 11, 17772 Ordis, Girona.</p>
+    </div>
+    <div class="footer-col"><h4>La maison</h4><ul>
+      <li><a href="/fr/la-casa.html" data-i18n="nav_casa">La maison</a></li>
+      <li><a href="/fr/lentorn.html" data-i18n="nav_entorn">Les environs</a></li>
+      <li><a href="/fr/ubicacio.html" data-i18n="nav_ubicacio">Situation</a></li>
+      <li><a href="/fr/reservar.html">Réserver</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul>
+      <li>turismeemporda2@gmail.com</li>
+      <li>+34 629 32 43 96</li>
+      <li><a href="/fr/contacte.html">Écrivez-nous</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Suivez-nous</h4><ul>
+      <li><a href="https://www.instagram.com/ametlleremporda/" target="_blank" rel="noopener">Instagram</a></li>
+    </ul></div>
+    </div>
+  <div class="footer-bottom">
+    <span>© 2026 L'Ametller · Ordis, Alt Empordà</span>
+  </div>
+</footer>
+
+<script>
+  // ——— CALENDAR ———
+  const monthNames = ['Gener','Febrer','Març','Abril','Maig','Juny','Juliol','Agost','Setembre','Octubre','Novembre','Desembre'];
+  const dowNames = ['dl','dt','dc','dj','dv','ds','dg'];
+
+  // Disponibilitat en directe via proxy iCal.
+  // Per afegir un canal nou, només cal afegir-lo a FEEDS.
+  const ICAL_PROXY = 'https://frosty-sea-9ffa.turismeemporda2.workers.dev/?url=';
+  const FEEDS = [
+    { name: 'Booking', url: 'https://ical.booking.com/v1/export?t=ba187edc-1b7f-4a7d-a724-e87990308b59' },
+    { name: 'Airbnb',  url: 'https://www.airbnb.com/calendar/ical/1423837359133350360.ics?t=f8d8cf4d404342dd934a9dbd47002009' },
+  ];
+  const REFRESH_MS = 5 * 60 * 1000; // resincronitza cada 5 minuts
+  let busy = new Set();
+
+  function parseICalDate(str) {
+    // handles YYYYMMDD or YYYYMMDDTHHMMSSZ
+    const s = str.replace(/T.*/, '').replace(/-/g, '');
+    return new Date(
+      parseInt(s.substring(0, 4)),
+      parseInt(s.substring(4, 6)) - 1,
+      parseInt(s.substring(6, 8))
+    );
+  }
+
+  function parseICal(text) {
+    const out = new Set();
+    const lines = text.replace(/\r\n/g, '\n').replace(/\r/g, '\n').split('\n');
+    let inEvent = false, dtStart = null, dtEnd = null;
+    for (const raw of lines) {
+      // unfold continuation lines (lines starting with space/tab belong to previous)
+      const line = raw.trimEnd();
+      if (line === 'BEGIN:VEVENT') { inEvent = true; dtStart = null; dtEnd = null; }
+      else if (line === 'END:VEVENT') {
+        inEvent = false;
+        if (dtStart && dtEnd) {
+          const d = new Date(dtStart);
+          while (d < dtEnd) {
+            out.add(`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`);
+            d.setDate(d.getDate() + 1);
+          }
+        }
+      } else if (inEvent) {
+        if (/^DTSTART/i.test(line)) {
+          dtStart = parseICalDate(line.split(':').slice(1).join(':'));
+        } else if (/^DTEND/i.test(line)) {
+          dtEnd = parseICalDate(line.split(':').slice(1).join(':'));
+        }
+      }
+    }
+    return out;
+  }
+
+  function setSyncStatus(msg, isError) {
+    const el = document.getElementById('sync-status');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.toggle('error', !!isError);
+  }
+
+  async function fetchFeed(feed) {
+    const resp = await fetch(ICAL_PROXY + encodeURIComponent(feed.url), { cache: 'no-cache' });
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    return parseICal(await resp.text());
+  }
+
+  async function loadBusyDates() {
+    const results = await Promise.allSettled(FEEDS.map(fetchFeed));
+
+    const merged = new Set();
+    const failed = [];
+    results.forEach((r, i) => {
+      if (r.status === 'fulfilled') r.value.forEach(k => merged.add(k));
+      else { failed.push(FEEDS[i].name); console.warn(`iCal ${FEEDS[i].name}:`, r.reason); }
+    });
+
+    if (failed.length === FEEDS.length) {
+      // Cap canal ha respost: no sabem què està ocupat. No mostrem tot lliure —
+      // conservem l'últim estat conegut i avisem, per no provocar sobrereserves.
+      setSyncStatus(
+        'No hem pogut comprovar la disponibilitat en directe. Les dates que veieu poden no estar actualitzades — us confirmarem la disponibilitat per correu.',
+        true
+      );
+    } else {
+      busy = merged;
+      const hora = new Date().toLocaleTimeString('ca-ES', { hour: '2-digit', minute: '2-digit' });
+      setSyncStatus(
+        failed.length
+          ? `— Sincronitzat ${hora} · sense resposta de ${failed.join(', ')}`
+          : `— Sincronitzat amb ${FEEDS.map(f => f.name).join(' i ')} · ${hora}`,
+        false
+      );
+    }
+
+    renderMonths();
+    updateSummary();
+  }
+
+  // Avui a mitjanit — referència per bloquejar dates passades
+  const TODAY = new Date(); TODAY.setHours(0, 0, 0, 0);
+
+  // El calendari sempre obre al mes actual; no s'ha de tocar mai a mà
+  let currentMonth = TODAY.getMonth();
+  let currentYear = TODAY.getFullYear();
+  let range = [];
+
+  /* ── TARIFES ───────────────────────────────────────────────
+     Preu per nit en €. Cada nit es cobra segons la seva pròpia data,
+     així una estada a cavall de dos períodes es calcula bé.
+     Els períodes especials manen per sobre del preu del mes.     */
+  const MONTH_RATES = [
+    420, // gener
+    420, // febrer
+    420, // març
+    420, // abril
+    430, // maig
+    440, // juny
+    480, // juliol
+    530, // agost
+    430, // setembre
+    420, // octubre
+    420, // novembre
+    420, // desembre
+  ];
+
+  // from/to inclusius, en format [mes(0-11), dia]
+  const SPECIAL_RATES = [
+    { key: 'rate_santjoan',  rate: 480, from: [5, 23],  to: [5, 24] },
+    { key: 'rate_purissima', rate: 440, from: [11, 5],  to: [11, 8] },
+    { key: 'rate_nadal',     rate: 460, from: [11, 24], to: [0, 1]  }, // creua l'any
+  ];
+
+  function rateFor(d) {
+    const m = d.getMonth(), day = d.getDate();
+    for (const s of SPECIAL_RATES) {
+      const [fm, fd] = s.from, [tm, td] = s.to;
+      const desDe = m > fm || (m === fm && day >= fd);
+      const finsA = m < tm || (m === tm && day <= td);
+      // Si el període creua el canvi d'any, val qualsevol dels dos trams
+      const dins = fm <= tm ? (desDe && finsA) : (desDe || finsA);
+      if (dins) return s.rate;
+    }
+    return MONTH_RATES[m];
+  }
+
+  // Desglossa una estada en nits, cadascuna amb la seva tarifa
+  function quote(startTs, endTs) {
+    const nits = [];
+    const d = new Date(startTs);
+    while (d.getTime() < endTs) {
+      nits.push(rateFor(d));
+      d.setDate(d.getDate() + 1);
+    }
+    return { nits, total: nits.reduce((a, b) => a + b, 0) };
+  }
+
+  function buildMonth(year, month) {
+    const first = new Date(year, month, 1);
+    const lastDay = new Date(year, month + 1, 0).getDate();
+    let offset = first.getDay() - 1; if (offset < 0) offset = 6;
+    const wrap = document.createElement('div');
+    wrap.className = 'res-month';
+    wrap.innerHTML = `<h4><span>${monthNames[month]}</span><small>${year}</small></h4><div class="res-grid"></div>`;
+    const g = wrap.querySelector('.res-grid');
+    dowNames.forEach(d => { const el = document.createElement('div'); el.className = 'dow'; el.textContent = d; g.appendChild(el); });
+    for (let i = 0; i < offset; i++) { const el = document.createElement('div'); el.className = 'res-day empty'; g.appendChild(el); }
+    for (let d = 1; d <= lastDay; d++) {
+      const el = document.createElement('div');
+      el.className = 'res-day';
+      el.textContent = d;
+      const key = `${year}-${month+1}-${d}`;
+      el.dataset.key = key;
+      el.dataset.year = year; el.dataset.month = month; el.dataset.day = d;
+      if (busy.has(key)) el.classList.add('busy');
+      if (new Date(year, month, d) < TODAY) el.classList.add('past');
+      el.addEventListener('click', () => {
+        if (el.classList.contains('busy') || el.classList.contains('past')) return;
+        const t = new Date(year, month, d).getTime();
+        if (range.length === 0 || range.length === 2) {
+          range = [t];
+        } else {
+          if (t < range[0]) range = [t, range[0]]; else range.push(t);
+        }
+        renderSelection();
+        updateSummary();
+      });
+      g.appendChild(el);
+    }
+    return wrap;
+  }
+
+  function renderMonths() {
+    const wrap = document.getElementById('months');
+    wrap.innerHTML = '';
+    wrap.appendChild(buildMonth(currentYear, currentMonth));
+    let nextM = currentMonth + 1, nextY = currentYear;
+    if (nextM > 11) { nextM = 0; nextY++; }
+    wrap.appendChild(buildMonth(nextY, nextM));
+    renderSelection();
+    syncPrevBtn();
+  }
+
+  function renderSelection() {
+    document.querySelectorAll('.res-day').forEach(el => {
+      el.classList.remove('selected','start','end','in-range');
+      if (!el.dataset.year) return;
+      const t = new Date(+el.dataset.year, +el.dataset.month, +el.dataset.day).getTime();
+      if (range.length === 1 && range[0] === t) el.classList.add('selected');
+      else if (range.length === 2) {
+        if (t === range[0]) el.classList.add('start');
+        else if (t === range[1]) el.classList.add('end');
+        else if (t > range[0] && t < range[1]) el.classList.add('in-range');
+      }
+    });
+  }
+
+  const fmt = ts => {
+    const d = new Date(ts);
+    const months = ['gen','feb','març','abr','maig','juny','jul','ag','set','oct','nov','des'];
+    return `${d.getDate()} · ${months[d.getMonth()]} · ${d.getFullYear()}`;
+  };
+
+  function updateSummary() {
+    const s = document.getElementById('sum-start');
+    const e = document.getElementById('sum-end');
+    const n = document.getElementById('sum-nights');
+    const total = document.getElementById('total');
+    const btn = document.getElementById('submit-btn');
+
+    if (range.length >= 1) { s.textContent = fmt(range[0]); s.classList.remove('muted'); }
+    else { s.textContent = '— · — · —'; s.classList.add('muted'); }
+
+    if (range.length === 2) {
+      e.textContent = fmt(range[1]);
+      e.classList.remove('muted');
+      const nights = Math.round((range[1] - range[0]) / 86400000);
+      n.textContent = `${nights}`;
+      n.classList.remove('muted');
+
+      const q = quote(range[0], range[1]);
+      // Agrupa per tarifa mantenint l'ordre d'aparició: "2 × 440 € + 3 × 480 €"
+      const grups = [];
+      q.nits.forEach(r => {
+        const g = grups.find(x => x.rate === r);
+        if (g) g.n++; else grups.push({ rate: r, n: 1 });
+      });
+      const desglos = grups.length === 1
+        ? `${nights} nits × ${grups[0].rate} €`
+        : grups.map(g => `${g.n} × ${g.rate} €`).join(' + ');
+
+      total.innerHTML = `${q.total.toLocaleString('ca-ES')} €<small>${desglos}</small>`;
+      btn.disabled = false;
+    } else {
+      e.textContent = '— · — · —'; e.classList.add('muted');
+      n.textContent = '—'; n.classList.add('muted');
+      total.innerHTML = '— €';
+      btn.disabled = true;
+    }
+  }
+
+  // No es pot navegar abans del mes actual
+  function atFirstMonth() {
+    return currentYear === TODAY.getFullYear() && currentMonth === TODAY.getMonth();
+  }
+  function syncPrevBtn() {
+    const b = document.getElementById('prev-month');
+    b.disabled = atFirstMonth();
+    b.style.opacity = b.disabled ? '0.3' : '';
+    b.style.cursor = b.disabled ? 'not-allowed' : '';
+  }
+  document.getElementById('prev-month').addEventListener('click', () => {
+    if (atFirstMonth()) return;
+    currentMonth--;
+    if (currentMonth < 0) { currentMonth = 11; currentYear--; }
+    renderMonths();
+  });
+  document.getElementById('next-month').addEventListener('click', () => {
+    currentMonth++;
+    if (currentMonth > 11) { currentMonth = 0; currentYear++; }
+    renderMonths();
+  });
+  document.getElementById('submit-btn').addEventListener('click', async () => {
+    const nom = document.getElementById('res-nom').value.trim();
+    const emailInput = document.getElementById('res-email');
+    const emailField = document.getElementById('email-field');
+    const email = emailInput.value.trim();
+    const emailValid = email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    emailField.classList.toggle('invalid', !emailValid);
+    if (!emailValid) { emailInput.focus(); return; }
+    emailField.classList.remove('invalid');
+    const btn = document.getElementById('submit-btn');
+    btn.disabled = true;
+    btn.textContent = '…';
+    try {
+      const startStr = document.getElementById('sum-start').textContent;
+      const endStr   = document.getElementById('sum-end').textContent;
+      const nights   = document.getElementById('sum-nights').textContent;
+      const ppl      = document.getElementById('ppl').value;
+      const tel      = document.getElementById('res-tel').value;
+      const data = new FormData();
+      data.append('nom',      nom);
+      data.append('correu',   email);
+      data.append('telefon',  tel);
+      data.append('persones', ppl);
+      data.append('entrada',  startStr);
+      data.append('sortida',  endStr);
+      data.append('nits',     nights);
+      const res = await fetch('https://formspree.io/f/mqejblng', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: data
+      });
+      if (res.ok) {
+        btn.textContent = '✓ Sol·licitud enviada';
+        const note = document.querySelector('.res-foot-note');
+        if (note) note.innerHTML = '— Us confirmem en menys de 24 hores per correu.';
+        if (typeof oaiq === 'function') {
+          oaiq("measure", "lead_created", { type: "customer_action" });
+        }
+      } else {
+        btn.disabled = false;
+        btn.textContent = 'Error — torneu a provar';
+      }
+    } catch {
+      btn.disabled = false;
+      btn.textContent = 'Error — torneu a provar';
+    }
+  });
+
+  // Clear email error on input
+  document.getElementById('res-email').addEventListener('input', () => {
+    document.getElementById('email-field').classList.remove('invalid');
+  });
+
+  // Start: fetch live availability then render
+  loadBusyDates();
+
+  // Manté la disponibilitat sincronitzada mentre la pàgina estigui oberta:
+  // cada 5 min, i immediatament en tornar a la pestanya.
+  setInterval(loadBusyDates, REFRESH_MS);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) loadBusyDates();
+  });
+</script>
+
+<script src="/lightbox.js"></script>
+      <div class="lb-overlay" id="lb" role="dialog" aria-modal="true" aria-label="Visualitzador de foto">
+        <button class="lb-close" id="lb-close" aria-label="Tancar">✕</button>
+        <button class="lb-prev" id="lb-prev" aria-label="Anterior">‹</button>
+        <img id="lb-img" src="" alt="">
+        <button class="lb-next" id="lb-next" aria-label="Següent">›</button>
+        <span class="lb-counter" id="lb-counter"></span>
+      </div>
+<script>try{localStorage.setItem("ametller_lang","fr")}catch(e){}</script>
+<script src="/translations.js"></script>
+
+
+</body></html>

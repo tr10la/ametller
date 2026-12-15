@@ -1,0 +1,14 @@
+# Sistema
+.DS_Store
+**/.DS_Store
+
+# Eines locals
+.netlify/
+.claude/
+node_modules/
+
+# Originals sense comprimir de les fotos (117 MB, no es publiquen)
+uploads/_originals_backup/
+
+# Captures de desenvolupament, no formen part del web
+screenshots/

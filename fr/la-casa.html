@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La maison · Location rurale à Ordis, Alt Empordà · L'Ametller</title>
+<meta name="description" content="Cinq chambres, deux salles de bains et un jardin de 800 m². Maison de village pour groupes jusqu'à 13 personnes à Ordis, Alt Empordà. Piscine enfants, barbecue, volley et Wi-Fi fibre.">
+<link rel="alternate" hreflang="ca" href="https://ametlleremporda.com/la-casa.html" />
+<link rel="alternate" hreflang="es" href="https://ametlleremporda.com/es/la-casa.html" />
+<link rel="alternate" hreflang="en" href="https://ametlleremporda.com/en/la-casa.html" />
+<link rel="alternate" hreflang="fr" href="https://ametlleremporda.com/fr/la-casa.html" />
+<link rel="alternate" hreflang="x-default" href="https://ametlleremporda.com/la-casa.html" />
+<link rel="canonical" href="https://ametlleremporda.com/fr/la-casa.html" />
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:title" content="La maison · Location rurale à Ordis, Alt Empordà · L'Ametller">
+<meta property="og:description" content="Cinq chambres, deux salles de bains et un jardin de 800 m². Maison de village pour groupes jusqu'à 13 personnes à Ordis, Alt Empordà. Piscine enfants, barbecue, volley et Wi-Fi fibre.">
+<meta property="og:url" content="https://ametlleremporda.com/fr/la-casa.html">
+<meta property="og:image" content="https://ametlleremporda.com/uploads/main.jpg">
+<meta property="og:site_name" content="L'Ametller">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="La maison · Location rurale à Ordis, Alt Empordà · L'Ametller">
+<meta name="twitter:description" content="Cinq chambres, deux salles de bains et un jardin de 800 m². Maison de village pour groupes jusqu'à 13 personnes à Ordis, Alt Empordà. Piscine enfants, barbecue, volley et Wi-Fi fibre.">
+<meta name="twitter:image" content="https://ametlleremporda.com/uploads/main.jpg">
+<link rel="stylesheet" href="/styles.css">
+<style>
+  .page-head {
+    background: var(--paper);
+    padding: 100px var(--gutter) 60px;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .page-head__inner {
+    max-width: 1340px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    align-items: end;
+  }
+  .page-head h1 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(2.63rem, 6.0vw, 5.25rem);
+    line-height: 0.92;
+    letter-spacing: -0.02em;
+    margin: 0;
+    color: var(--moss);
+  }
+  .page-head h1 em { font-style: italic; color: var(--sage); }
+  .page-head .lede {
+    font-size: 19px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+    margin: 0;
+    max-width: 40ch;
+  }
+  .page-head .breadcrumb {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 32px;
+  }
+
+  /* spec strip */
+  .spec-strip {
+    background: var(--moss);
+    color: var(--paper);
+    padding: 40px var(--gutter);
+  }
+  .spec-strip__inner {
+    max-width: 1340px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 24px;
+  }
+  .spec {
+    border-left: 1px solid rgba(246,241,229,0.18);
+    padding-left: 18px;
+  }
+  .spec:first-child { border-left: 0; padding-left: 0; }
+  .spec .k {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--sage-soft);
+    margin-bottom: 6px;
+  }
+  .spec .v {
+    font-family: var(--display);
+    font-size: 1.5rem;
+    line-height: 1.1;
+  }
+
+  /* hero photo full bleed */
+  .full-photo {
+    aspect-ratio: 16/8;
+    background: var(--sage-bg);
+    position: relative;
+    overflow: hidden;
+  }
+  .full-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .full-photo .photo-caption {
+    left: var(--gutter);
+    bottom: 24px;
+  }
+
+  /* room block */
+  .room {
+    padding: clamp(3.0rem, 6.0vw, 5.25rem) var(--gutter);
+    background: var(--paper);
+  }
+  .room:nth-child(even) { background: var(--paper-deep); }
+  .room__inner {
+    max-width: 1340px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.18fr) minmax(360px, 0.82fr);
+    gap: clamp(42px, 5vw, 72px);
+    align-items: center;
+  }
+  .room--reversed .room__inner > *:first-child { order: 2; }
+  /* all photo grid images: natural size, no crop */
+  .room__photos .photo img,
+  .room__photos--duo .photo img,
+  .room__photos--single .photo img,
+  .room__photos--quad .photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* default 3-photo grid (banys, etc.) */
+  .room__photos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(12px, 1.4vw, 18px);
+    align-items: start;
+  }
+  .room__photos .photo { width: 100%; }
+  .room__photos .photo:first-child { grid-row: span 1; }
+  .room__text .num {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ochre);
+    margin-bottom: 14px;
+  }
+  .room__text h2 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(1.8rem, 3.75vw, 3.0rem);
+    line-height: 1;
+    letter-spacing: -0.015em;
+    margin: 0 0 24px;
+    color: var(--moss);
+  }
+  .room__text h2 em { font-style: italic; color: var(--sage); }
+  .room__text p {
+    color: var(--ink-soft);
+    font-size: 18px;
+    line-height: 1.65;
+    margin: 0 0 18px;
+    max-width: 42ch;
+  }
+  .room__features {
+    list-style: none; padding: 0; margin: 36px 0 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 24px;
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+  }
+  .room__features li {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    display: flex;
+    gap: 10px;
+  }
+  .room__features li::before {
+    content: "—";
+    color: var(--sage);
+  }
+
+  /* amenities band */
+  .amenities {
+    background: var(--paper-deep);
+    padding: clamp(3.0rem, 6.0vw, 5.25rem) var(--gutter);
+  }
+  .amenities__inner {
+    max-width: 1340px;
+    margin: 0 auto;
+  }
+  .amenities__head {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 56px;
+  }
+  .amenities__head h2 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(1.8rem, 3.75vw, 3.0rem);
+    line-height: 1;
+    color: var(--moss);
+    margin: 0;
+  }
+  .amenities__head h2 em { font-style: italic; color: var(--sage); }
+  .amenities__head p { color: var(--ink-soft); max-width: 38ch; margin: 0; font-size: 17px; line-height: 1.6; }
+
+  .amenities__cols {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+    border-top: 1px solid var(--line);
+    padding-top: 40px;
+  }
+  .amenities__col h4 {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ochre);
+    margin: 0 0 18px;
+    font-weight: 500;
+  }
+  .amenities__col ul { list-style: none; margin: 0; padding: 0; }
+  .amenities__col li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line-soft);
+    font-size: 16px;
+    color: var(--ink-soft);
+    display: flex;
+    justify-content: space-between;
+  }
+  .amenities__col li span:last-child {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    color: var(--sage);
+    text-transform: uppercase;
+    align-self: center;
+  }
+
+  /* distribution plan */
+  .layout-plan {
+    background: var(--paper);
+    padding: clamp(3.0rem, 6.0vw, 5.25rem) var(--gutter);
+  }
+  .layout-plan__inner {
+    max-width: 1340px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 72px;
+    align-items: start;
+  }
+  .layout-plan h2 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(1.8rem, 3.75vw, 3.0rem);
+    line-height: 1;
+    color: var(--moss);
+    margin: 0 0 24px;
+  }
+  .layout-plan h2 em { font-style: italic; color: var(--sage); }
+  .layout-plan p {
+    color: var(--ink-soft);
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0;
+    max-width: 42ch;
+  }
+  .house-plan {
+    background: var(--paper-deep);
+    border: 1px solid var(--line);
+    padding: clamp(18px, 3vw, 32px);
+  }
+  .house-plan__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 0.7fr;
+    grid-template-rows: 0.9fr 0.85fr 0.75fr 2.2fr 0.72fr 0.65fr;
+    gap: 8px;
+    min-height: 560px;
+  }
+  .plan-room {
+    border: 1px solid rgba(107, 122, 78, 0.55);
+    background: rgba(107, 122, 78, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 12px;
+    font-family: var(--display);
+    font-size: clamp(1.47rem, 2.67vw, 2.13rem);
+    color: var(--moss);
+    min-width: 0;
+  }
+  .plan-room small {
+    display: block;
+    margin-top: 5px;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  .plan-room--service { background: rgba(178, 126, 63, 0.1); }
+  .plan-room--living {
+    grid-column: 1 / 4;
+    grid-row: 4;
+    font-size: clamp(1.35rem, 3.0vw, 2.25rem);
+    background: rgba(107, 122, 78, 0.12);
+  }
+  .plan-room--terrace {
+    grid-column: 1 / 4;
+    grid-row: 5;
+    background: rgba(201, 184, 145, 0.22);
+  }
+  .plan-room--garden {
+    grid-column: 1 / 4;
+    grid-row: 6;
+    background: rgba(26, 46, 28, 0.08);
+  }
+  .plan-room--bath { grid-column: 1 / 3; grid-row: 2; }
+  .plan-room--bed { grid-column: 1 / 3; grid-row: 1; }
+  .plan-room--hall { grid-column: 1 / 3; grid-row: 3; }
+  .plan-room--kitchen { grid-column: 3; grid-row: 1 / 3; }
+  .plan-room--vestibule { grid-column: 3; grid-row: 3; }
+
+  /* duo: 2 photos side by side, natural ratio */
+  .room__photos--duo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    align-items: start;
+  }
+  .room__photos--duo .photo { width: 100%; }
+  .room__photos--duo .photo:first-child { grid-row: span 1; }
+
+  /* single photo, natural height */
+  .room__photos--single {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+  .room__photos--single .photo { width: 100%; }
+  .room__photos--single .photo:first-child { grid-row: span 1; }
+
+  /* quad: 2×2 grid, natural ratios per photo */
+  .room__photos--quad {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    align-items: start;
+  }
+  .room__photos--quad .photo { width: 100%; }
+  .room__photos--quad .photo:first-child { grid-row: span 1; }
+
+  /* banys: 2×2 grid, natural ratios */
+  .room__photos--banys {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: clamp(12px, 1.4vw, 18px);
+    align-items: start;
+  }
+  .room__photos--banys .photo { width: 100%; }
+
+  /* jardí: 4-col full-width, 4:3 crops */
+  .room__photos--jardi {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    align-items: start;
+  }
+  .room__photos--jardi .photo { width: 100%; }
+  .room__photos--jardi .photo img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    display: block;
+  }
+  /* jardí section: text header + full-width photos */
+  .room--garden-wide .room__inner {
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 36px;
+  }
+  .room--garden-wide .room__features {
+    margin-top: 0;
+    border-top: 0;
+    padding-top: 0;
+    align-self: center;
+  }
+  .jardí-photos-strip {
+    max-width: 1340px;
+    margin: 0 auto;
+    padding: 0 var(--gutter) clamp(2.25rem, 3.75vw, 3.0rem);
+  }
+
+  /* bedroom divider header */
+  .rooms-header {
+    background: var(--paper-deep);
+    padding: 48px var(--gutter) 28px;
+    border-top: 1px solid var(--line-soft);
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .rooms-header__inner {
+    max-width: 1340px;
+    margin: 0 auto;
+    display: flex;
+    align-items: baseline;
+    gap: 32px;
+  }
+  .rooms-header h2 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(1.49rem, 3.0vw, 2.25rem);
+    color: var(--moss);
+    margin: 0;
+  }
+  .rooms-header h2 em { font-style: italic; color: var(--sage); }
+  .rooms-header .sub {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+
+  @media (max-width: 900px) {
+    .page-head__inner { grid-template-columns: 1fr; gap: 32px; }
+    .spec-strip__inner { grid-template-columns: 1fr 1fr 1fr; }
+    .room__inner { grid-template-columns: 1fr; gap: 36px; }
+    .room--reversed .room__inner > *:first-child { order: 0; }
+    .room__photos { grid-template-columns: 1fr 1fr; }
+    .room__photos--duo { grid-template-columns: 1fr 1fr; }
+    .room__photos--quad { grid-template-columns: 1fr 1fr; }
+    .room__photos--single { grid-template-columns: 1fr; }
+    .room__photos--banys { grid-template-columns: 1fr 1fr; }
+    .room__photos--jardi { grid-template-columns: repeat(2, 1fr); }
+    .room--garden-wide .room__inner { grid-template-columns: 1fr; }
+    .room--garden-wide .room__features { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 24px; }
+    .amenities__head, .amenities__cols, .layout-plan__inner { grid-template-columns: 1fr; gap: 36px; }
+    .house-plan__grid {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: repeat(8, minmax(72px, auto));
+      min-height: 0;
+    }
+    .plan-room--bath,
+    .plan-room--bed,
+    .plan-room--hall,
+    .plan-room--living,
+    .plan-room--terrace,
+    .plan-room--garden { grid-column: 1 / 3; }
+    .plan-room--bed { grid-row: 1; }
+    .plan-room--bath { grid-row: 2; }
+    .plan-room--hall { grid-row: 3; }
+    .plan-room--kitchen { grid-column: 1; grid-row: 4; }
+    .plan-room--vestibule { grid-column: 2; grid-row: 4; }
+    .plan-room--living { grid-row: 5 / 7; }
+    .plan-room--terrace { grid-row: 7; }
+    .plan-room--garden { grid-row: 8; }
+  }
+</style>
+<!-- Meta Pixel Code -->
+<script src="https://connect.facebook.net/signals/config/4807447026179757?v=2.9.438&amp;r=stable&amp;domain=127.0.0.1&amp;hme=4453c87d489b6902031c012cadd2731893cd69feb64fe8a61b339727247a7703&amp;ex_m=118%2C242%2C171%2C27%2C82%2C83%2C162%2C78%2C77%2C11%2C181%2C102%2C20%2C153%2C141%2C46%2C85%2C90%2C149%2C176%2C183%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C115%2C161%2C72%2C185%2C110%2C184%2C211%2C263%2C37%2C84%2C283%2C282%2C281%2C14%2C25%2C28%2C40%2C62%2C117%2C68%2C10%2C73%2C111%2C112%2C113%2C119%2C144%2C38%2C36%2C146%2C147%2C148%2C143%2C142%2C172%2C86%2C175%2C173%2C174%2C57%2C69%2C67%2C137%2C19%2C179%2C52%2C333%2C334%2C335%2C332%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C163%2C87%2C126%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C124%2C160%2C164%2C53%2C125%2C29%2C26%2C133%2C79%2C43%2C166%2C165%2C167%2C157%2C155%2C30%2C42%2C66%2C123%2C178%2C80%2C21%2C128%2C93%2C76%2C23%2C97%2C98%2C130%2C96%2C151%2C150%2C154%2C109%2C177%2C180%2C41%2C349%2C371%2C256%2C238%2C70%2C239%2C237%2C374%2C365%2C59%2C257%2C121%2C145%2C92%2C135%2C61%2C54%2C56%2C127%2C134%2C140%2C139%2C65%2C74%2C168%2C88%2C89%2C129%2C44%2C39%2C60%2C63%2C114%2C182%2C1%2C138%2C16%2C136%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C132%2C101%2C100%2C187%2C188%2C106%2C107%2C9%2C116%2C186%2C58%2C158%2C99%2C91%2C81%2C131%2C120%2C169%2C50%2C159%2C0%2C94%2C152%2C156%2C170%2C45%2C122%2C13%2C189" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '4807447026179757');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=4807447026179757&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<!-- OpenAI Ads Pixel -->
+<script>
+  window.oaiq = window.oaiq || function () {
+    (window.oaiq.q = window.oaiq.q || []).push(arguments);
+  };
+  oaiq("init", { pixelId: "3bCNoikgMTNQDa7kMcjE8u" });
+</script>
+<script async="" src="https://bzrcdn.openai.com/sdk/oaiq.min.js"></script>
+<!-- End OpenAI Ads Pixel -->
+</head>
+<body data-screen-label="02 La casa">
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="/fr/" class="brand"><img src="/uploads/logo-branca.png" class="brand__logo" alt="" aria-hidden="true">L'Ametller</a>
+    <nav class="nav">
+      <a href="/fr/" data-i18n="nav_home">Accueil</a>
+      <a href="/fr/la-casa.html" aria-current="page">La maison</a>
+      <a href="/fr/lentorn.html" data-i18n="nav_entorn">Les environs</a>
+      <a href="/fr/ubicacio.html" data-i18n="nav_ubicacio">Situation</a>
+      <a href="/fr/contacte.html" data-i18n="nav_contacte">Contact</a>
+    </nav>
+    <div style="display:flex; gap:18px; align-items:center;">
+      <div class="lang-switch">
+            <a href="/la-casa.html" hreflang="ca">CA</a>
+            <a href="/es/la-casa.html" hreflang="es">ES</a>
+            <a href="/en/la-casa.html" hreflang="en">EN</a>
+            <a href="/fr/la-casa.html" class="is-active" hreflang="fr">FR</a>
+            </div>
+      <a href="/fr/reservar.html" class="cta-pill" data-i18n="nav_reservar">Réserver</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="page-head__inner">
+    <div>
+      <div class="breadcrumb" data-i18n="page_lacasa_bc">L'Ametller / La maison</div>
+      <h1 data-i18n="page_lacasa_h1">La maison,<br><em>de l'intérieur</em>.</h1>
+    </div>
+    <p class="lede" data-i18n="page_lacasa_lede">Cinq chambres, deux salles de bains, cuisine indépendante entièrement équipée, grands espaces de vie et jardin avec petite piscine pour les enfants, barbecue, 4 transats, château gonflable et terrain de volley.</p>
+  </div>
+</section>
+
+<section class="spec-strip">
+  <div class="spec-strip__inner">
+    <div class="spec"><div class="k" data-i18n="spec_cap">Capacité</div><div class="v" data-i18n="spec_cap_v">13 personnes</div></div>
+    <div class="spec"><div class="k" data-i18n="spec_hab">Chambres</div><div class="v" data-i18n="spec_hab_v">5</div></div>
+    <div class="spec"><div class="k" data-i18n="spec_ban">Salles de bains</div><div class="v" data-i18n="spec_ban_v">2 complètes</div></div>
+    <div class="spec"><div class="k" data-i18n="spec_ext">Extérieur</div><div class="v" data-i18n="spec_ext_v">Petite piscine enfants · BBQ</div></div>
+    <div class="spec"><div class="k" data-i18n="spec_jard">Jardin</div><div class="v" data-i18n="spec_jard_v">800 m²</div></div>
+    <div class="spec"><div class="k" data-i18n="spec_plant">Étages</div><div class="v" data-i18n="spec_plant_v">2 + terrasse</div></div>
+  </div>
+</section>
+
+<div class="full-photo">
+  <img src="/uploads/main.jpg" alt="L'Ametller · façana i jardí" style="object-position: center 45%; cursor: zoom-in;">
+  <div class="photo-caption">01 · Façade · jardin · printemps 2026</div>
+</div>
+
+<!-- Jardí i piscina — PRIMER -->
+<section class="room room--garden-wide" style="background:var(--paper-deep);">
+  <div class="room__inner">
+    <div class="room__text">
+      <div class="num" data-i18n="room_garden_num">01 — Extérieur · 800 m²</div>
+      <h2 data-i18n="room_garden_h2">Jardin,<br><em>piscine et barbecue</em></h2>
+      <p data-i18n="room_garden_p">Petite piscine pour les enfants, barbecue dans le jardin, 4 transats, château gonflable, coin chill-out, grand jardin et terrain de volley. L'extérieur est le cœur de la maison.</p>
+    </div>
+    <ul class="room__features">
+      <li>Petite piscine · pour les enfants</li>
+      <li>Barbecue dans le jardin</li>
+      <li>Terrain de volley</li>
+      <li>Table extérieure · 13 couverts</li>
+      <li>Transats · coin détente</li>
+      <li>Château gonflable</li>
+      <li>Parking privé</li>
+    </ul>
+  </div>
+  <div class="jardí-photos-strip">
+    <div class="room__photos--jardi">
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/main.jpg" alt="L'Ametller · façana i jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/amics.jpg" alt="Amics al jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/piscinaangular.jpg" alt="Piscina per als nens"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/chillout.jpg" alt="Zona chill·out"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/tumbones.jpg" alt="Gandules i zona de descans"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/piscina3.jpg" alt="Piscina · ambient"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/volei-bo.jpg" alt="Pista de vòlei en acció"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/inflable.jpg" alt="Castell inflable per als nens"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/exteriorvi.jpg" alt="Vista exterior del jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/exteriorvi2.jpg" alt="Vista exterior 2"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/voleidetall.jpg" alt="Detall xarxa de vòlei"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/taulaexterior.jpg" alt="Taula exterior al jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/piscina4.jpg" alt="Piscina · vista des de dalt"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/pingpong.jpg" alt="Taula de ping-pong al jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/basquet.jpg" alt="Cistella de bàsquet al jardí"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Room 1: Living -->
+<section class="room" style="background:var(--paper);">
+  <div class="room__inner">
+    <div class="room__photos room__photos--duo">
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/menjador.jpg" alt="Sala d'estar amb llar de foc"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/menjador-taula.jpg" alt="Taula menjador amb vistes al jardí"></div>
+    </div>
+    <div class="room__text">
+      <div class="num" data-i18n="room_living_num">01 — Rez-de-chaussée · 48 m²</div>
+      <h2 data-i18n="room_living_h2">Salle à manger<br>et <em>salon</em></h2>
+      <p data-i18n="room_living_p">Une grande pièce ensoleillée avec canapés profonds et grande table pour treize, avec vue sur le jardin. Le cœur de la maison : longues tablées, après-midis de cartes, soirées Trivial.</p>
+      <ul class="room__features">
+        <li>Table pour 13</li>
+        <li>TV</li>
+        <li>Chauffage central</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Room 2: Kitchen -->
+<section class="room room--reversed" style="background:var(--paper-deep);">
+  <div class="room__inner">
+    <div class="room__text">
+      <div class="num" data-i18n="room_kitchen_num">02 — Rez-de-chaussée · 22 m²</div>
+      <h2 data-i18n="room_kitchen_h2">Cuisine<br><em>indépendante</em></h2>
+      <p data-i18n="room_kitchen_p">Cuisine indépendante, séparée de la salle à manger, entièrement équipée : four, plaques, lave-vaisselle, 1 grand réfrigérateur, cheminée, cafetière expresso et italienne. Pensée pour vraiment cuisiner.</p>
+      <ul class="room__features">
+        <li>Four · plaques</li>
+        <li>1 grand réfrigérateur</li>
+        <li>Lave-vaisselle</li>
+        <li>Cheminée</li>
+        <li>Cafetière expresso et italienne</li>
+        <li>Vaisselle pour 13</li>
+        <li>Ustensiles de base</li>
+      </ul>
+    </div>
+    <div class="room__photos room__photos--duo">
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/cuina-bona.jpg" alt="Cuina totalment equipada"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/cuina-vistes.jpg" alt="Finestra de la cuina al jardí"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Bedrooms header -->
+<div class="rooms-header">
+  <div class="rooms-header__inner">
+    <h2>Les <em>habitacions</em></h2>
+    <span class="sub">— 5 chambres · 13 personnes · 2 salles de bains</span>
+  </div>
+</div>
+
+<!-- Hab 1: Doble + individual amb balcó -->
+<section class="room" style="background:var(--paper);">
+  <div class="room__inner">
+    <div class="room__photos room__photos--duo">
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/doble-individual-1.jpg" alt="Habitació doble + individual amb balcó"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/doble-individal-1.jpg" alt="Habitació doble + individual · angle"></div>
+    </div>
+    <div class="room__text">
+      <div class="num">03 — Chambre 1 · 3 personnes</div>
+      <h2>Double<br><em>+ simple avec balcon</em></h2>
+      <p>Lit double et lit simple. Balcon privé avec vue sur l'extérieur. La combinaison idéale pour un couple avec un enfant, ou trois amis qui veulent chacun leur espace.</p>
+      <ul class="room__features">
+        <li>Lit double</li>
+        <li>Lit simple</li>
+        <li>Accès au balcon</li>
+        <li>Ventilateur de plafond</li>
+        <li>Armoire</li>
+        <li>Draps inclus</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Hab 2: Triple -->
+<section class="room room--reversed" style="background:var(--paper-deep);">
+  <div class="room__inner">
+    <div class="room__text">
+      <div class="num">04 — Chambre 2 · 3 personnes</div>
+      <h2>Triple<br><em>trois lits</em></h2>
+      <p>Une chambre très lumineuse avec trois lits simples et deux grandes fenêtres. Parfaite pour des enfants ou des jeunes qui préfèrent chacun leur espace.</p>
+      <ul class="room__features">
+        <li>3 lits simples</li>
+        <li>2 grandes fenêtres</li>
+        <li>Climatisation</li>
+        <li>Ventilateur de plafond</li>
+        <li>Armoires</li>
+        <li>Draps inclus</li>
+      </ul>
+    </div>
+    <div class="room__photos room__photos--single">
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/hab3mas1.jpg" alt="Habitació triple · tres llits"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Hab 3: Doble + individual -->
+<section class="room" style="background:var(--paper);">
+  <div class="room__inner">
+    <div class="room__photos room__photos--single">
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/nouhab4.jpg" alt="Habitació doble + individual"></div>
+    </div>
+    <div class="room__text">
+      <div class="num">05 — Chambre 3 · 3 personnes</div>
+      <h2>Double<br><em>+ simple</em></h2>
+      <p>Lit double et lit simple. Ventilateur de plafond et ambiance tranquille. Idéal pour les familles avec un enfant ou trois amis qui veulent chacun leur espace.</p>
+      <ul class="room__features">
+        <li>Lit double</li>
+        <li>Lit simple</li>
+        <li>Ventilateur de plafond</li>
+        <li>Armoire</li>
+        <li>Tables de chevet</li>
+        <li>Draps inclus</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Hab 4: Doble tranquil·la -->
+<section class="room room--reversed" style="background:var(--paper-deep);">
+  <div class="room__inner">
+    <div class="room__text">
+      <div class="num">06 — Chambre 4 · 2 personnes</div>
+      <h2>Double<br><em>tranquille</em></h2>
+      <p>La chambre la plus sereine de la maison. Lit double, table de chevet et lumière douce. Parfaite pour un couple qui souhaite vraiment se reposer.</p>
+      <ul class="room__features">
+        <li>Lit double</li>
+        <li>Table de chevet</li>
+        <li>Ventilateur de plafond</li>
+        <li>Armoire</li>
+        <li>Draps inclus</li>
+      </ul>
+    </div>
+    <div class="room__photos room__photos--single">
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/habbaix.jpg" alt="Habitació 4 · doble tranquil·la"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Hab 5: Doble amb balcó (penúltima) -->
+<section class="room" style="background:var(--paper);">
+  <div class="room__inner">
+    <div class="room__photos room__photos--single">
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf2840.jpg" alt="Habitació doble amb balcó · vistes al jardí"></div>
+    </div>
+    <div class="room__text">
+      <div class="num">07 — Chambre 5 · 2 personnes</div>
+      <h2>Double<br><em>avec balcon</em></h2>
+      <p>Lit double avec balcon donnant sur le jardin et grande armoire. La lumière du matin entre à flots et la brise de l'Empordà rafraîchit les nuits d'été.</p>
+      <ul class="room__features">
+        <li>Lit double</li>
+        <li>Balcon · vues sur le jardin</li>
+        <li>Armoire</li>
+        <li>Ventilateur de plafond</li>
+        <li>Tables de chevet</li>
+        <li>Draps inclus</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Banys -->
+<section class="room room--reversed" style="background:var(--paper-deep);">
+  <div class="room__inner">
+    <div class="room__text">
+      <div class="num">08 — 2 salles de bains complètes</div>
+      <h2>Salles de bains<br><em>complètes</em></h2>
+      <p>La maison dispose de deux salles de bains complètes. Les deux ont du marbre, de l'espace de rangement et un sèche-cheveux. Les serviettes sont incluses dans toutes les réservations.</p>
+      <ul class="room__features">
+        <li>Salle de bains 1</li>
+        <li>Salle de bains 2 · douche</li>
+        <li>Serviettes incluses</li>
+        <li>Sèche-cheveux</li>
+        <li>Produits de base</li>
+      </ul>
+    </div>
+    <div class="room__photos room__photos--banys">
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/lavabodalt.jpg" alt="Bany principal dalt"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/lavabobaix.jpg" alt="Bany planta baixa"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/lavaboadalt.jpg" alt="Bany dalt · vista general"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/baixlavabo.jpg" alt="Lavabo planta baixa"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Amenities -->
+<section class="amenities" data-screen-label="Equipaments">
+  <div class="amenities__inner">
+    <div class="amenities__head">
+      <h2>Tot el que<br><em>hi trobareu</em>.</h2>
+      <p>La liste complète. Si vous avez besoin de quelque chose d'autre (chaise haute, lit bébé, ventilateurs supplémentaires), demandez-le et nous le préparerons avant votre arrivée.</p>
+    </div>
+
+    <div class="amenities__cols">
+      <div class="amenities__col">
+        <h4>— Cuisine</h4>
+        <ul>
+          <li><span>Four électrique</span><span>Sí</span></li>
+          <li><span>Plaques 4 feux</span><span>Sí</span></li>
+          <li><span>Lave-vaisselle</span><span>Sí</span></li>
+          <li><span>Réfrigérateur + congélateur</span><span>1 unité</span></li>
+          <li><span>Cafetière expresso</span><span>Sí</span></li>
+          <li><span>Cafetière italienne</span><span>3 tailles</span></li>
+          <li><span>Micro-ondes</span><span>Sí</span></li>
+          <li><span>Vaisselle et couverts</span><span>x13</span></li>
+          <li><span>Huiles, sel, épices de base</span><span>Sí</span></li>
+        </ul>
+      </div>
+      <div class="amenities__col">
+        <h4>— Confort</h4>
+        <ul>
+          <li><span>Wi-Fi fibre</span><span>300 Mb</span></li>
+          <li><span>Chauffage central</span><span>Gasoil</span></li>
+          <li><span>Climatisation</span><span>Salons</span></li>
+          <li><span>Ventilateurs de plafond</span><span>Ch.</span></li>
+          <li><span>Cheminée</span><span>Sí</span></li>
+          <li><span>TV</span><span>Sí</span></li>
+          <li><span>Draps et serviettes</span><span>Inclus</span></li>
+          <li><span>Lit bébé et chaise haute</span><span>Sur demande</span></li>
+        </ul>
+      </div>
+      <div class="amenities__col">
+        <h4>— Extérieur</h4>
+        <ul>
+          <li><span>Petite piscine · pour les enfants</span><span>Jardin</span></li>
+          <li><span>Barbecue dans le jardin</span><span>Sí</span></li>
+          <li><span>Terrain de volley</span><span>Réglm.</span></li>
+          <li><span>Jardin privé</span><span>800 m²</span></li>
+          <li><span>Table extérieure</span><span>13 couverts</span></li>
+          <li><span>Transats</span><span>x4</span></li>
+          <li><span>Château gonflable</span><span>Sí</span></li>
+          <li><span>Parking</span><span>x4</span></li>
+          <li><span>Chiens</span><span>Dehors · nous consulter</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Distribució -->
+<section class="layout-plan" data-screen-label="Distribució">
+  <div class="layout-plan__inner">
+    <div>
+      <h2 data-i18n="layout_h2">Comment elle est<br><em>distribuée</em>.</h2>
+      <p data-i18n="layout_p">Schéma indicatif du rez-de-chaussée selon la distribution réelle : la cuisine est indépendante, la salle à manger occupe l'espace central et la terrasse couverte rejoint directement le jardin et le terrain de volley.</p>
+    </div>
+    <div class="house-plan" aria-label="Esquema de distribució de la planta baixa">
+      <div class="house-plan__grid">
+        <div class="plan-room plan-room--service plan-room--bath" data-i18n="layout_bath">Salle de bains 1<small>Rez-de-chaussée</small></div>
+        <div class="plan-room plan-room--bed" data-i18n="layout_bed">Chambre 1<small>Indépendante</small></div>
+        <div class="plan-room plan-room--hall" data-i18n="layout_hall">Couloir</div>
+        <div class="plan-room plan-room--service plan-room--kitchen" data-i18n="layout_kitchen">Cuisine<small>Indépendante</small></div>
+        <div class="plan-room plan-room--service plan-room--vestibule" data-i18n="layout_vestibule">Vestibule</div>
+        <div class="plan-room plan-room--living" data-i18n="layout_living">Salle à manger<small>Espace central</small></div>
+        <div class="plan-room plan-room--terrace" data-i18n="layout_terrace">Terrasse couverte</div>
+        <div class="plan-room plan-room--garden" data-i18n="layout_garden">Jardin · terrain de volley</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Galeria completa -->
+<section class="full-gallery">
+  <div class="full-gallery__inner">
+    <h2 data-i18n="gallery_h2">Galerie <em>complète</em></h2>
+    <div class="gallery-grid">
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/casafront.jpg" alt="Façana de la casa"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf3248.jpg" alt="Exterior i jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf3244.jpg" alt="Jardí i façana"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf3247.jpg" alt="Arbres fruiters"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/cireres.jpg" alt="Cirerers al jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf3256.jpg" alt="Camí d'entrada"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/vistesterrat.jpg" alt="Vistes des del terrat"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf3277.jpg" alt="Vistes als Pirineus"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/bbcoa.jpg" alt="Barbacoa al jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/piscina2.jpg" alt="Piscina infantil · per als nens"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf3282.jpg" alt="Piscina infantil · aigua neta"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf3279.jpg" alt="Piscina infantil i barbacoa"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf2747.jpg" alt="Hamaques al jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf2749.jpg" alt="Zona de descans"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/volei.jpg" alt="Pista de vòlei"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/taulaexterior.jpg" alt="Taula exterior"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/jardimisc.jpg" alt="Jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/jardimisc2.jpg" alt="Jardí 2"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/jardimisc3.jpg" alt="Jardí 3"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/jardimisc4.jpg" alt="Jardí 4"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/jardimisc5.jpg" alt="Jardí 5"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/jardimisc6.jpg" alt="Jardí 6"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/jardimisc7.jpg" alt="Jardí 7"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/jardimisc10.jpg" alt="Jardí 10"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/piscina4.jpg" alt="Piscina · vista des de dalt"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/pingpong.jpg" alt="Taula de ping-pong al jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/basquet.jpg" alt="Cistella de bàsquet al jardí"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf2761.jpg" alt="Habitació triple"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dsc02342.jpg" alt="Detall casa"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dsc02343.jpg" alt="Detall casa 2"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf3252.jpg" alt="Bany principal"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/dscf3253.jpg" alt="Bany · detall"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/picadalt.jpg" alt="Pica dalt"></div>
+      <div class="photo" style="cursor: zoom-in;"><img loading="lazy" src="/uploads/picabaix.jpg" alt="Pica baix"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" style="background: var(--moss);">
+  <div class="cta-band__inner">
+    <h2 style="font-family: var(--display); font-weight: 400; font-size: clamp(1.95rem, 4.51vw, 3.75rem); line-height: 0.95; letter-spacing: -0.02em; margin: 0 0 32px; color: var(--paper);">Voir la disponibilité<br>i <em style="font-style:italic; color:var(--ochre-soft);">choisissez vos dates</em>.</h2>
+    <a href="/fr/reservar.html" class="btn-solid" style="background: var(--paper); color: var(--moss);">Vérifier la disponibilité</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4 class="footer-mark">L'Ametller<em>.</em></h4>
+      <p style="opacity:0.75; font-size:15px; line-height:1.6; max-width:32ch;">Casa de poble familiar al cor de l'Alt Empordà. Plaça Catalunya 11, 17772 Ordis, Girona.</p>
+    </div>
+    <div class="footer-col"><h4>La maison</h4><ul>
+      <li><a href="/fr/la-casa.html" data-i18n="nav_casa">La maison</a></li>
+      <li><a href="/fr/lentorn.html" data-i18n="nav_entorn">Les environs</a></li>
+      <li><a href="/fr/ubicacio.html" data-i18n="nav_ubicacio">Situation</a></li>
+      <li><a href="/fr/reservar.html">Réserver</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul>
+      <li>turismeemporda2@gmail.com</li>
+      <li>+34 629 32 43 96</li>
+      <li><a href="/fr/contacte.html">Écrivez-nous</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Suivez-nous</h4><ul>
+      <li><a href="https://www.instagram.com/ametlleremporda/" target="_blank" rel="noopener">Instagram</a></li>
+    </ul></div>
+    </div>
+  <div class="footer-bottom">
+    <span>© 2026 L'Ametller · Ordis, Alt Empordà</span>
+  </div>
+</footer>
+
+<script src="/lightbox.js"></script>
+      <div class="lb-overlay" id="lb" role="dialog" aria-modal="true" aria-label="Visualitzador de foto">
+        <button class="lb-close" id="lb-close" aria-label="Tancar">✕</button>
+        <button class="lb-prev" id="lb-prev" aria-label="Anterior">‹</button>
+        <img id="lb-img" src="" alt="">
+        <button class="lb-next" id="lb-next" aria-label="Següent">›</button>
+        <span class="lb-counter" id="lb-counter"></span>
+      </div>
+<script>try{localStorage.setItem("ametller_lang","fr")}catch(e){}</script>
+<script src="/translations.js"></script>
+<a href="/fr/reservar.html" class="sticky-reservar" data-i18n="nav_reservar">Réserver</a>
+<script>
+(function(){
+  var btn = document.querySelector('.sticky-reservar');
+  if (!btn) return;
+  var show = function(){ btn.classList.toggle('is-visible', window.scrollY > 80); };
+  window.addEventListener('scroll', show, { passive: true });
+  show();
+})();
+</script>
+
+
+</body></html>
