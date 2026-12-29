@@ -120,7 +120,7 @@ const T = {
     contact_form_h2:   "Un missatge.",
     contact_send:      "Enviar missatge",
     contact_success_h: "Rebut. Gràcies.",
-    contact_success_p: "T'escrivim de tornada en poques hores. Si és urgent, truca'ns al +34 629 32 43 96.",
+    contact_success_p: "T'escrivim de tornada en poques hores. Si és urgent, truca'ns al +34 633 97 86 76.",
 
     /* — UBICACIÓ page — */
     ubic_h1:          "On som,<br/><em>i com s'hi arriba</em>.",
@@ -267,7 +267,7 @@ const T = {
     contact_form_h2:   "Un mensaje.",
     contact_send:      "Enviar mensaje",
     contact_success_h: "Recibido. Gracias.",
-    contact_success_p: "Os escribimos de vuelta en pocas horas. Si es urgente, llamadnos al +34 629 32 43 96.",
+    contact_success_p: "Os escribimos de vuelta en pocas horas. Si es urgente, llamadnos al +34 633 97 86 76.",
 
     ubic_h1:          "Dónde estamos,<br/><em>y cómo llegar</em>.",
     ubic_distancias_h2: "En el corazón<br/>del <em>Empordà</em>.",
@@ -411,7 +411,7 @@ const T = {
     contact_form_h2:   "A message.",
     contact_send:      "Send message",
     contact_success_h: "Got it. Thank you.",
-    contact_success_p: "We'll reply within a few hours. For urgent enquiries call +34 629 32 43 96.",
+    contact_success_p: "We'll reply within a few hours. For urgent enquiries call +34 633 97 86 76.",
 
     ubic_h1:          "Where we are,<br/><em>and how to get here</em>.",
     ubic_distancias_h2: "In the heart<br/>of <em>Empordà</em>.",
@@ -555,7 +555,7 @@ const T = {
     contact_form_h2:   "Un message.",
     contact_send:      "Envoyer le message",
     contact_success_h: "Reçu. Merci.",
-    contact_success_p: "Nous vous répondrons dans quelques heures. Pour les urgences, appelez le +34 629 32 43 96.",
+    contact_success_p: "Nous vous répondrons dans quelques heures. Pour les urgences, appelez le +34 633 97 86 76.",
 
     ubic_h1:          "Où nous sommes,<br/><em>et comment arriver</em>.",
     ubic_distancias_h2: "Au cœur<br/>de <em>l'Empordà</em>.",
@@ -1141,7 +1141,7 @@ Object.assign(STATIC_TEXT.en, {
   "Dilluns a divendres · 9 a 20 h": "Monday to Friday · 9am to 8pm",
   "En enviar, acceptes que guardem el teu correu només per respondre't.": "By sending, you agree that we store your email only to reply to you.",
   "Rebut. Gràcies.": "Got it. Thank you.",
-  "T'escrivim de tornada en poques hores. Si és urgent, truca'ns o envia'ns un WhatsApp al +34 629 32 43 96.": "We'll reply within a few hours. For urgent enquiries, call or WhatsApp us at +34 629 32 43 96.",
+  "T'escrivim de tornada en poques hores. Si és urgent, truca'ns o envia'ns un WhatsApp al +34 633 97 86 76.": "We'll reply within a few hours. For urgent enquiries, call or WhatsApp us at +34 633 97 86 76.",
   // Reservar
   "— Estada mínima · 2 nits en general · 3–7 nits (estiu & festius, consultar)": "— Minimum stay · 2 nights in general · 3–7 nights (summer & holidays, please enquire)",
   "En general 2 nits. Mesos d'estiu i festius, entre 3 i 7 nits (consultar).": "2 nights in general. Summer months and public holidays, between 3 and 7 nights (please enquire).",
@@ -1380,7 +1380,7 @@ Object.assign(STATIC_TEXT.fr, {
   "Dilluns a divendres · 9 a 20 h": "Lundi à vendredi · 9 h à 20 h",
   "En enviar, acceptes que guardem el teu correu només per respondre't.": "En envoyant, vous acceptez que nous conservions votre e-mail uniquement pour vous répondre.",
   "Rebut. Gràcies.": "Reçu. Merci.",
-  "T'escrivim de tornada en poques hores. Si és urgent, truca'ns o envia'ns un WhatsApp al +34 629 32 43 96.": "Nous vous répondrons en quelques heures. Pour les urgences, appelez ou envoyez un WhatsApp au +34 629 32 43 96.",
+  "T'escrivim de tornada en poques hores. Si és urgent, truca'ns o envia'ns un WhatsApp al +34 633 97 86 76.": "Nous vous répondrons en quelques heures. Pour les urgences, appelez ou envoyez un WhatsApp au +34 633 97 86 76.",
   // Reservar
   "— Estada mínima · 2 nits en general · 3–7 nits (estiu & festius, consultar)": "— Séjour minimum · 2 nuits en général · 3–7 nuits (été et fériés, nous consulter)",
   "En general 2 nits. Mesos d'estiu i festius, entre 3 i 7 nits (consultar).": "En général 2 nuits. Mois d'été et jours fériés, entre 3 et 7 nuits (nous consulter).",
